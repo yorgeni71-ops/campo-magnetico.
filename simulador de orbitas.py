@@ -17,22 +17,22 @@ fig, ax = plt.subplots(figsize=(7, 7))
 ax.set_facecolor("black")
 
 # Definición de parámetros
-n_puntos = 200 # Número de puntos en cada órbita
-t = np.linspace(0, 20, n_puntos) # Eje de tiempo para las funciones seno
-n_orbitas = 5 # Número de órbitas a dibujar simultáneamente
+n_puntos = 200  # Número de puntos en cada órbita
+t = np.linspace(0, 20, n_puntos)  # Eje de tiempo para las funciones seno
+n_orbitas = 5  # Número de órbitas a dibujar simultáneamente
 # Generamos 5 colores distintos del mapa de color 'plasma'
 colors = plt.cm.plasma(np.linspace(0, 1, n_orbitas))
 
 # --- Bucle de Animación ---
 
 # El bucle controla el paso del tiempo de la animación
-for i in range(200): # El bucle se repite 200 veces
+for i in range(200):  # El bucle se repite 200 veces
     # 1. Limpiamos el gráfico en cada iteración para redibujar las órbitas
     # Esto elimina todas las líneas del plot anterior
     ax.clear()
 
     # 2. Volvemos a aplicar las configuraciones de la ventana (necesario tras ax.clear())
-    ax.set_facecolor("black") # Fondo negro
+    ax.set_facecolor("black")  # Fondo negro
     ax.set_xlim(-2, 2)       # Límites X
     ax.set_ylim(-2, 2)       # Límites Y
 
